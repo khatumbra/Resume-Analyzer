@@ -18,6 +18,7 @@ The project is designed to analyze resumes and provide useful insights to help c
 - Python
 - LangChain
 - LangGraph
+- Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
 - Sentence Transformers
 - ChromaDB
@@ -27,19 +28,17 @@ The project is designed to analyze resumes and provide useful insights to help c
 
 ```text
 Resume_analyzer/
-│
-├── analyzer/       # Resume analysis modules
-├── embeddings/     # Embedding management
-├── graph/          # LangGraph workflow
-├── llm/            # LLM management
-├── loaders/        # Resume loading
-├── prompts/        # Prompt templates
-├── retriever/      # Document retrieval
-├── splitter/       # Text splitting
-├── ui/             # Gradio user interface
-├── utils/          # Helper functions
-├── vectorstore/    # Vector database operations
-│
+├── analyzer/
+├── embeddings/
+├── graph/
+├── llm/
+├── loaders/
+├── prompts/
+├── retriever/
+├── splitter/
+├── ui/
+├── utils/
+├── vectorstore/
 ├── app.py
 ├── config.py
 ├── requirements.txt
@@ -49,31 +48,31 @@ Resume_analyzer/
 
 ## Installation
 
-1. Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/khatumbra/Resume-Analyzer.git
 ```
 
-2. Open the project folder:
+### 2. Open the project folder
 
 ```bash
 cd Resume_analyzer
 ```
 
-3. Create a virtual environment:
+### 3. Create a virtual environment
 
 ```bash
 python -m venv .venv
 ```
 
-4. Activate the environment on Windows:
+### 4. Activate the environment (Windows)
 
 ```bash
 .venv\Scripts\activate
 ```
 
-5. Install dependencies:
+### 5. Install dependencies
 
 ```bash
 python -m pip install -r requirements.txt
@@ -85,6 +84,10 @@ python -m pip install -r requirements.txt
 python app.py
 ```
 
-## Purpose
+## Author
 
-The goal of this project is to explore how Generative AI, RAG, and multi-step AI workflows can be used to make resume analysis more useful and efficient.
+**Munaf Khatumbara**
+
+AI/ML & Generative AI Developer (Learner)
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/munaf-khatumbara-a5b880282/)
